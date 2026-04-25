@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  padding: min(50%, 2em);
+  background-color: rgb(0, 0, 0);
+}
+
+.calc-card {
+  padding: 2em;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: #222429;
+  color: white;
+  margin-top: 60px;
+}
+
+.calc-card input {
+  display: inline-block;
+  background: black;
+  color: white;
+  width: 50%;
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.calc-card button {
+  width: 800px;
+  height: 40px;
+  padding: 2em;
+  border: none;
+  border-radius: 4px;
+  background: rgb(58, 52, 52);
+  color: white;
+  margin-top: 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.calc-card button:hover {
+  background: rgb(78, 72, 72);
+}
+
+.calc-card p {
+  margin-top: 10px;
+  font-size: 1.2em;
+}
+
+.operator {
+  font-size: 1.5em;
+}
+
+@media screen and (max-width: 600px) {
+  .calc-card {
+    padding: 1em;
+    margin-bottom: 50px;
+  }
+
+  .calc-card input,
+  .calc-card button {
+    width: 100%;
+    margin: 0.5em 0;
+  }
+
+  .calc-card p {
+    font-size: 1em;
+  }
+}
